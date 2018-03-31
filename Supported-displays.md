@@ -1,6 +1,6 @@
 Display compatibility is under heavy development so this page is likely to change frequently.
 
-## Logging(Standard Output)
+## Logging (Standard output)
 
 The logging display is used to see what actions would have been performed by a real display.
 
