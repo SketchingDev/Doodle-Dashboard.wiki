@@ -1,5 +1,21 @@
 Display compatibility is under heavy development so this page is likely to change frequently.
 
+## Logging(Standard Output)
+
+The logging display is used to see what actions would have been performed by a real display e.g.
+
+```
+Write text: 'Local Weather'
+Write text: ''
+Flush called
+```
+
+**Configuration**
+```
+display:logging
+```
+
+
 ## [PaPiRus][papirus] (under development)
 
 Support is being built in for the following dimensions: 
