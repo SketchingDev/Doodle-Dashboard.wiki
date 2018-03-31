@@ -1,5 +1,7 @@
 ## [RSS](http://www.whatisrss.com/)
 
+**Configuration**
+
 ```yaml
 data-sources:
   - source: rss
@@ -10,6 +12,7 @@ data-sources:
 
 The Slack feed requires an API token.
 
+**Configuration**
 ```yaml
 data-sources:
   - source: slack
