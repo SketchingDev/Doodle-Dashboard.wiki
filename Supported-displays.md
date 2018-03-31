@@ -2,34 +2,29 @@ Display compatibility is under heavy development so this page is likely to chang
 
 ## Logging(Standard Output)
 
-The logging display is used to see what actions would have been performed by a real display e.g.
-
-```
-Write text: 'Local Weather'
-Write text: ''
-Flush called
-```
+The logging display is used to see what actions would have been performed by a real display.
 
 **Configuration**
+
 ```
 display:logging
 ```
 
-
 ## [PaPiRus][papirus] (under development)
 
-Support is being built in for the following dimensions: 
+Provide the following key depending on the size of your PaPiRus display:
  
- * papirus-1x44inch
- * papirus-1x9inch
- * papirus-2x0inch
- * papirus-2x6inch
- * papirus-2x7inch
+ * papirus-1.44inch
+ * papirus-1.9inch
+ * papirus-2.0inch
+ * papirus-2.6inch
+ * papirus-2.7inch
 
 **Configuration**
 
 ```yaml
-display: papirus-1x9inch
+display: <Key>
 ```
+
 
 [papirus]: https://uk.pi-supply.com/products/papirus-epaper-eink-screen-hat-for-raspberry-pi
