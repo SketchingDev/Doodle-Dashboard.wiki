@@ -5,7 +5,7 @@
 interval: 5
 display: logging
 
-data-sources:
+data-feeds:
   - source: rss
     url: https://weather-broker-cdn.api.bbci.co.uk/en/forecast/rss/3day/2643123
 
